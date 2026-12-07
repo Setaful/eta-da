@@ -117,7 +117,6 @@
   "NTE_Pokoii/3737"
  ],
  "TG NTEDARK": [
-  "NTEDARK/3719",
   "NTEDARK/3720",
   "NTEDARK/3721",
   "NTEDARK/3724",
@@ -216,7 +215,8 @@
   "NTEDARK/3882",
   "NTEDARK/3884",
   "NTEDARK/3887",
-  "NTEDARK/3895"
+  "NTEDARK/3895",
+  "NTEDARK/3896"
  ],
  "TG Info_Neverness_to_Everness": [
   "Info_Neverness_to_Everness/1053",
@@ -558,7 +558,8 @@
   "ntenewsru/695",
   "ntenewsru/697",
   "ntenewsru/698",
-  "ntenewsru/699"
+  "ntenewsru/699",
+  "ntenewsru/700"
  ],
  "Слив nte_blednaya": [
   "nte_blednaya/125",
