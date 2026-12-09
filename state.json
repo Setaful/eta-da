@@ -86,7 +86,9 @@
   "NTEanabioz/1947",
   "NTEanabioz/1950",
   "NTEanabioz/1951",
-  "NTEanabioz/1952"
+  "NTEanabioz/1952",
+  "NTEanabioz/1953",
+  "NTEanabioz/1954"
  ],
  "TG NTE_Pokoii": [
   "NTE_Pokoii/3669",
@@ -153,8 +155,6 @@
   "NTE_Pokoii/3808"
  ],
  "TG NTEDARK": [
-  "NTEDARK/3757",
-  "NTEDARK/3759",
   "NTEDARK/3760",
   "NTEDARK/3761",
   "NTEDARK/3762",
@@ -252,7 +252,9 @@
   "NTEDARK/4016",
   "NTEDARK/4017",
   "NTEDARK/4026",
-  "NTEDARK/4027"
+  "NTEDARK/4027",
+  "NTEDARK/4028",
+  "NTEDARK/4029"
  ],
  "TG Info_Neverness_to_Everness": [
   "Info_Neverness_to_Everness/1053",
@@ -298,7 +300,9 @@
   "Info_Neverness_to_Everness/1123",
   "Info_Neverness_to_Everness/1124",
   "Info_Neverness_to_Everness/1125",
-  "Info_Neverness_to_Everness/1132"
+  "Info_Neverness_to_Everness/1132",
+  "Info_Neverness_to_Everness/1133",
+  "Info_Neverness_to_Everness/1138"
  ],
  "TG Neverness_to_EvernessRU": [
   "Neverness_to_EvernessRU/1406",
@@ -486,7 +490,12 @@
   "Neverness_to_Everness_RU/1692",
   "Neverness_to_Everness_RU/1694",
   "Neverness_to_Everness_RU/1696",
-  "Neverness_to_Everness_RU/1697"
+  "Neverness_to_Everness_RU/1697",
+  "Neverness_to_Everness_RU/1698",
+  "Neverness_to_Everness_RU/1699",
+  "Neverness_to_Everness_RU/1700",
+  "Neverness_to_Everness_RU/1703",
+  "Neverness_to_Everness_RU/1704"
  ],
  "TG NTENews": [
   "NTENews/2664",
@@ -539,7 +548,9 @@
   "NTENews/2757",
   "NTENews/2761",
   "NTENews/2762",
-  "NTENews/2763"
+  "NTENews/2763",
+  "NTENews/2764",
+  "NTENews/2765"
  ],
  "TG Nevernesstoeverness_leaks": [
   "Nevernesstoeverness_leaks/2294",
@@ -650,7 +661,11 @@
   "NevernessToEverness/1662",
   "NevernessToEverness/1663",
   "NevernessToEverness/1664",
-  "NevernessToEverness/1665"
+  "NevernessToEverness/1665",
+  "NevernessToEverness/1666",
+  "NevernessToEverness/1667",
+  "NevernessToEverness/1670",
+  "NevernessToEverness/1671"
  ],
  "TG hotori_nte": [
   "hotori_nte/1548",
@@ -691,7 +706,9 @@
   "ntenewsru/699",
   "ntenewsru/700",
   "ntenewsru/701",
-  "ntenewsru/702"
+  "ntenewsru/702",
+  "ntenewsru/703",
+  "ntenewsru/704"
  ],
  "Слив nte_blednaya": [
   "nte_blednaya/125",
@@ -777,7 +794,8 @@
   "Seele_NTE_Leaks/4160",
   "Seele_NTE_Leaks/4161",
   "Seele_NTE_Leaks/4162",
-  "Seele_NTE_Leaks/4163"
+  "Seele_NTE_Leaks/4163",
+  "Seele_NTE_Leaks/4164"
  ],
  "X @NTE_GL": [
   "2120728293875810595",
