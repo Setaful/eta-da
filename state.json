@@ -148,10 +148,11 @@
   "NTE_Pokoii/3798",
   "NTE_Pokoii/3799",
   "NTE_Pokoii/3805",
-  "NTE_Pokoii/3806"
+  "NTE_Pokoii/3806",
+  "NTE_Pokoii/3807",
+  "NTE_Pokoii/3808"
  ],
  "TG NTEDARK": [
-  "NTEDARK/3755",
   "NTEDARK/3757",
   "NTEDARK/3759",
   "NTEDARK/3760",
@@ -250,7 +251,8 @@
   "NTEDARK/4006",
   "NTEDARK/4016",
   "NTEDARK/4017",
-  "NTEDARK/4026"
+  "NTEDARK/4026",
+  "NTEDARK/4027"
  ],
  "TG Info_Neverness_to_Everness": [
   "Info_Neverness_to_Everness/1053",
@@ -483,7 +485,8 @@
   "Neverness_to_Everness_RU/1691",
   "Neverness_to_Everness_RU/1692",
   "Neverness_to_Everness_RU/1694",
-  "Neverness_to_Everness_RU/1696"
+  "Neverness_to_Everness_RU/1696",
+  "Neverness_to_Everness_RU/1697"
  ],
  "TG NTENews": [
   "NTENews/2664",
@@ -645,7 +648,9 @@
   "NevernessToEverness/1660",
   "NevernessToEverness/1661",
   "NevernessToEverness/1662",
-  "NevernessToEverness/1663"
+  "NevernessToEverness/1663",
+  "NevernessToEverness/1664",
+  "NevernessToEverness/1665"
  ],
  "TG hotori_nte": [
   "hotori_nte/1548",
@@ -697,7 +702,8 @@
   "nte_blednaya/139",
   "nte_blednaya/145",
   "nte_blednaya/147",
-  "nte_blednaya/150"
+  "nte_blednaya/150",
+  "nte_blednaya/151"
  ],
  "Слив Seele_NTE_Leaks": [
   "Seele_NTE_Leaks/3897",
