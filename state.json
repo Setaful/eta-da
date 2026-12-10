@@ -187,7 +187,6 @@
   "NTE_Pokoii/3846"
  ],
  "TG NTEDARK": [
-  "NTEDARK/3781",
   "NTEDARK/3782",
   "NTEDARK/3784",
   "NTEDARK/3786",
@@ -286,7 +285,8 @@
   "NTEDARK/4060",
   "NTEDARK/4069",
   "NTEDARK/4071",
-  "NTEDARK/4080"
+  "NTEDARK/4080",
+  "NTEDARK/4084"
  ],
  "TG Info_Neverness_to_Everness": [
   "Info_Neverness_to_Everness/1053",
@@ -552,7 +552,9 @@
   "Neverness_to_Everness_RU/1712",
   "Neverness_to_Everness_RU/1714",
   "Neverness_to_Everness_RU/1716",
-  "Neverness_to_Everness_RU/1718"
+  "Neverness_to_Everness_RU/1718",
+  "Neverness_to_Everness_RU/1720",
+  "Neverness_to_Everness_RU/1722"
  ],
  "TG NTENews": [
   "NTENews/2664",
@@ -743,7 +745,8 @@
   "NevernessToEverness/1683",
   "NevernessToEverness/1685",
   "NevernessToEverness/1687",
-  "NevernessToEverness/1689"
+  "NevernessToEverness/1689",
+  "NevernessToEverness/1691"
  ],
  "TG hotori_nte": [
   "hotori_nte/1548",
