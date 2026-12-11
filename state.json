@@ -190,7 +190,6 @@
   "NTE_Pokoii/3847"
  ],
  "TG NTEDARK": [
-  "NTEDARK/3800",
   "NTEDARK/3801",
   "NTEDARK/3802",
   "NTEDARK/3803",
@@ -289,7 +288,8 @@
   "NTEDARK/4101",
   "NTEDARK/4111",
   "NTEDARK/4113",
-  "NTEDARK/4116"
+  "NTEDARK/4116",
+  "NTEDARK/4117"
  ],
  "TG Info_Neverness_to_Everness": [
   "Info_Neverness_to_Everness/1053",
@@ -815,7 +815,6 @@
   "nte_blednaya/151"
  ],
  "Слив Seele_NTE_Leaks": [
-  "Seele_NTE_Leaks/3916",
   "Seele_NTE_Leaks/3917",
   "Seele_NTE_Leaks/3918",
   "Seele_NTE_Leaks/3919",
@@ -914,7 +913,8 @@
   "Seele_NTE_Leaks/4264",
   "Seele_NTE_Leaks/4267",
   "Seele_NTE_Leaks/4269",
-  "Seele_NTE_Leaks/4272"
+  "Seele_NTE_Leaks/4272",
+  "Seele_NTE_Leaks/4273"
  ],
  "X @NTE_GL": [
   "2120728293875810595",
