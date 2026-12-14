@@ -200,7 +200,6 @@
   "NTE_Pokoii/3853"
  ],
  "TG NTEDARK": [
-  "NTEDARK/3830",
   "NTEDARK/3831",
   "NTEDARK/3832",
   "NTEDARK/3834",
@@ -299,7 +298,8 @@
   "NTEDARK/4137",
   "NTEDARK/4138",
   "NTEDARK/4139",
-  "NTEDARK/4142"
+  "NTEDARK/4142",
+  "NTEDARK/4143"
  ],
  "TG Info_Neverness_to_Everness": [
   "Info_Neverness_to_Everness/1053",
@@ -360,7 +360,8 @@
   "Info_Neverness_to_Everness/1166",
   "Info_Neverness_to_Everness/1167",
   "Info_Neverness_to_Everness/1177",
-  "Info_Neverness_to_Everness/1186"
+  "Info_Neverness_to_Everness/1186",
+  "Info_Neverness_to_Everness/1191"
  ],
  "TG Neverness_to_EvernessRU": [
   "Neverness_to_EvernessRU/1406",
