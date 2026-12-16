@@ -128,7 +128,8 @@
   "NTEanabioz/2006",
   "NTEanabioz/2007",
   "NTEanabioz/2008",
-  "NTEanabioz/2009"
+  "NTEanabioz/2009",
+  "NTEanabioz/2010"
  ],
  "TG NTE_Pokoii": [
   "NTE_Pokoii/3669",
@@ -221,7 +222,6 @@
   "NTE_Pokoii/3860"
  ],
  "TG NTEDARK": [
-  "NTEDARK/3859",
   "NTEDARK/3860",
   "NTEDARK/3863",
   "NTEDARK/3864",
@@ -320,7 +320,8 @@
   "NTEDARK/4162",
   "NTEDARK/4163",
   "NTEDARK/4164",
-  "NTEDARK/4165"
+  "NTEDARK/4165",
+  "NTEDARK/4166"
  ],
  "TG Info_Neverness_to_Everness": [
   "Info_Neverness_to_Everness/1053",
@@ -915,8 +916,6 @@
   "nte_blednaya/165"
  ],
  "Слив Seele_NTE_Leaks": [
-  "Seele_NTE_Leaks/4324",
-  "Seele_NTE_Leaks/4325",
   "Seele_NTE_Leaks/4326",
   "Seele_NTE_Leaks/4327",
   "Seele_NTE_Leaks/4328",
@@ -1014,7 +1013,9 @@
   "Seele_NTE_Leaks/4453",
   "Seele_NTE_Leaks/4454",
   "Seele_NTE_Leaks/4455",
-  "Seele_NTE_Leaks/4456"
+  "Seele_NTE_Leaks/4456",
+  "Seele_NTE_Leaks/4462",
+  "Seele_NTE_Leaks/4463"
  ],
  "X @NTE_GL": [
   "2120728293875810595",
