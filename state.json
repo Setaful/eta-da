@@ -60,9 +60,6 @@
   "yt:video:MQAKI8T9BPM"
  ],
  "TG NTEanabioz": [
-  "NTEanabioz/1810",
-  "NTEanabioz/1811",
-  "NTEanabioz/1812",
   "NTEanabioz/1814",
   "NTEanabioz/1815",
   "NTEanabioz/1816",
@@ -159,10 +156,12 @@
   "NTEanabioz/2096",
   "NTEanabioz/2097",
   "NTEanabioz/2099",
-  "NTEanabioz/2101"
+  "NTEanabioz/2101",
+  "NTEanabioz/2103",
+  "NTEanabioz/2104",
+  "NTEanabioz/2105"
  ],
  "TG NTE_Pokoii": [
-  "NTE_Pokoii/3708",
   "NTE_Pokoii/3709",
   "NTE_Pokoii/3713",
   "NTE_Pokoii/3714",
@@ -261,13 +260,10 @@
   "NTE_Pokoii/3903",
   "NTE_Pokoii/3907",
   "NTE_Pokoii/3911",
-  "NTE_Pokoii/3913"
+  "NTE_Pokoii/3913",
+  "NTE_Pokoii/3915"
  ],
  "TG NTEDARK": [
-  "NTEDARK/4035",
-  "NTEDARK/4036",
-  "NTEDARK/4044",
-  "NTEDARK/4045",
   "NTEDARK/4047",
   "NTEDARK/4048",
   "NTEDARK/4050",
@@ -363,7 +359,11 @@
   "NTEDARK/4219",
   "NTEDARK/4228",
   "NTEDARK/4230",
-  "NTEDARK/4232"
+  "NTEDARK/4232",
+  "NTEDARK/4237",
+  "NTEDARK/4238",
+  "NTEDARK/4243",
+  "NTEDARK/4244"
  ],
  "TG Info_Neverness_to_Everness": [
   "Info_Neverness_to_Everness/1053",
@@ -448,7 +448,9 @@
   "Info_Neverness_to_Everness/1220",
   "Info_Neverness_to_Everness/1224",
   "Info_Neverness_to_Everness/1225",
-  "Info_Neverness_to_Everness/1226"
+  "Info_Neverness_to_Everness/1226",
+  "Info_Neverness_to_Everness/1227",
+  "Info_Neverness_to_Everness/1228"
  ],
  "TG Neverness_to_EvernessRU": [
   "Neverness_to_EvernessRU/1406",
@@ -533,7 +535,9 @@
   "Neverness_to_EvernessRU/1553",
   "Neverness_to_EvernessRU/1557",
   "Neverness_to_EvernessRU/1558",
-  "Neverness_to_EvernessRU/1560"
+  "Neverness_to_EvernessRU/1560",
+  "Neverness_to_EvernessRU/1561",
+  "Neverness_to_EvernessRU/1562"
  ],
  "TG kvashnya5": [
   "kvashnya5/803",
@@ -604,11 +608,11 @@
   "kvashnya5/870",
   "kvashnya5/871",
   "kvashnya5/872",
-  "kvashnya5/873"
+  "kvashnya5/873",
+  "kvashnya5/874",
+  "kvashnya5/875"
  ],
  "TG MIU_VERSE": [
-  "MIU_VERSE/2666",
-  "MIU_VERSE/2667",
   "MIU_VERSE/2668",
   "MIU_VERSE/2669",
   "MIU_VERSE/2673",
@@ -706,7 +710,9 @@
   "MIU_VERSE/2996",
   "MIU_VERSE/2998",
   "MIU_VERSE/3000",
-  "MIU_VERSE/3001"
+  "MIU_VERSE/3001",
+  "MIU_VERSE/3003",
+  "MIU_VERSE/3004"
  ],
  "TG Neverness_to_Everness_RU": [
   "Neverness_to_Everness_RU/1629",
@@ -956,7 +962,9 @@
   "Nevernesstoeverness_leaks/2431",
   "Nevernesstoeverness_leaks/2434",
   "Nevernesstoeverness_leaks/2436",
-  "Nevernesstoeverness_leaks/2438"
+  "Nevernesstoeverness_leaks/2438",
+  "Nevernesstoeverness_leaks/2440",
+  "Nevernesstoeverness_leaks/2441"
  ],
  "TG NevernessToEverness": [
   "NevernessToEverness/1590",
@@ -1056,7 +1064,8 @@
   "NevernessToEverness/1721",
   "NevernessToEverness/1722",
   "NevernessToEverness/1723",
-  "NevernessToEverness/1725"
+  "NevernessToEverness/1725",
+  "NevernessToEverness/1727"
  ],
  "TG hotori_nte": [
   "hotori_nte/1548",
@@ -1126,7 +1135,8 @@
   "nte_blednaya/173",
   "nte_blednaya/174",
   "nte_blednaya/175",
-  "nte_blednaya/177"
+  "nte_blednaya/177",
+  "nte_blednaya/179"
  ],
  "Слив Seele_NTE_Leaks": [
   "Seele_NTE_Leaks/4353",
