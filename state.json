@@ -162,8 +162,6 @@
   "NTEanabioz/2105"
  ],
  "TG NTE_Pokoii": [
-  "NTE_Pokoii/3709",
-  "NTE_Pokoii/3713",
   "NTE_Pokoii/3714",
   "NTE_Pokoii/3716",
   "NTE_Pokoii/3717",
@@ -261,11 +259,11 @@
   "NTE_Pokoii/3907",
   "NTE_Pokoii/3911",
   "NTE_Pokoii/3913",
-  "NTE_Pokoii/3915"
+  "NTE_Pokoii/3915",
+  "NTE_Pokoii/3916",
+  "NTE_Pokoii/3917"
  ],
  "TG NTEDARK": [
-  "NTEDARK/4047",
-  "NTEDARK/4048",
   "NTEDARK/4050",
   "NTEDARK/4059",
   "NTEDARK/4060",
@@ -363,7 +361,9 @@
   "NTEDARK/4237",
   "NTEDARK/4238",
   "NTEDARK/4243",
-  "NTEDARK/4244"
+  "NTEDARK/4244",
+  "NTEDARK/4251",
+  "NTEDARK/4252"
  ],
  "TG Info_Neverness_to_Everness": [
   "Info_Neverness_to_Everness/1053",
@@ -610,7 +610,8 @@
   "kvashnya5/872",
   "kvashnya5/873",
   "kvashnya5/874",
-  "kvashnya5/875"
+  "kvashnya5/875",
+  "kvashnya5/876"
  ],
  "TG MIU_VERSE": [
   "MIU_VERSE/2668",
@@ -1065,7 +1066,8 @@
   "NevernessToEverness/1722",
   "NevernessToEverness/1723",
   "NevernessToEverness/1725",
-  "NevernessToEverness/1727"
+  "NevernessToEverness/1727",
+  "NevernessToEverness/1728"
  ],
  "TG hotori_nte": [
   "hotori_nte/1548",
@@ -1139,14 +1141,6 @@
   "nte_blednaya/179"
  ],
  "Слив Seele_NTE_Leaks": [
-  "Seele_NTE_Leaks/4353",
-  "Seele_NTE_Leaks/4354",
-  "Seele_NTE_Leaks/4355",
-  "Seele_NTE_Leaks/4356",
-  "Seele_NTE_Leaks/4357",
-  "Seele_NTE_Leaks/4358",
-  "Seele_NTE_Leaks/4359",
-  "Seele_NTE_Leaks/4360",
   "Seele_NTE_Leaks/4361",
   "Seele_NTE_Leaks/4362",
   "Seele_NTE_Leaks/4363",
@@ -1238,7 +1232,15 @@
   "Seele_NTE_Leaks/4496",
   "Seele_NTE_Leaks/4498",
   "Seele_NTE_Leaks/4500",
-  "Seele_NTE_Leaks/4501"
+  "Seele_NTE_Leaks/4501",
+  "Seele_NTE_Leaks/4503",
+  "Seele_NTE_Leaks/4504",
+  "Seele_NTE_Leaks/4505",
+  "Seele_NTE_Leaks/4506",
+  "Seele_NTE_Leaks/4507",
+  "Seele_NTE_Leaks/4508",
+  "Seele_NTE_Leaks/4509",
+  "Seele_NTE_Leaks/4510"
  ],
  "X @NTE_GL": [
   "2120728293875810595",
