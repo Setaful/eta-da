@@ -266,7 +266,6 @@
   "NTE_Pokoii/3967"
  ],
  "TG NTEDARK": [
-  "NTEDARK/4085",
   "NTEDARK/4086",
   "NTEDARK/4087",
   "NTEDARK/4088",
@@ -365,7 +364,8 @@
   "NTEDARK/4256",
   "NTEDARK/4258",
   "NTEDARK/4262",
-  "NTEDARK/4264"
+  "NTEDARK/4264",
+  "NTEDARK/4265"
  ],
  "TG Info_Neverness_to_Everness": [
   "Info_Neverness_to_Everness/1053",
@@ -912,7 +912,8 @@
   "NTENews/2839",
   "NTENews/2840",
   "NTENews/2841",
-  "NTENews/2842"
+  "NTENews/2842",
+  "NTENews/2843"
  ],
  "TG Nevernesstoeverness_leaks": [
   "Nevernesstoeverness_leaks/2294",
